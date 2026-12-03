@@ -22,3 +22,11 @@
 - pkg:deb/debian/debdelta@0.70%2Bnmu2?arch=ppc64el
 - pkg:deb/debian/debdelta@0.70%2Bnmu2?arch=riscv64
 - pkg:deb/debian/debdelta@0.70%2Bnmu2?arch=s390x
+- pkg:deb/debian/debdelta@0.71?arch=amd64
+- pkg:deb/debian/debdelta@0.71?arch=arm64
+- pkg:deb/debian/debdelta@0.71?arch=armhf
+- pkg:deb/debian/debdelta@0.71?arch=i386
+- pkg:deb/debian/debdelta@0.71?arch=loong64
+- pkg:deb/debian/debdelta@0.71?arch=ppc64el
+- pkg:deb/debian/debdelta@0.71?arch=riscv64
+- pkg:deb/debian/debdelta@0.71?arch=s390x

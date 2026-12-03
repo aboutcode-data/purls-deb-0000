@@ -26,3 +26,4 @@
 - pkg:deb/debian/libdicomscope-jni@3.6.0-28?arch=ppc64el
 - pkg:deb/debian/libdicomscope-jni@3.6.0-28?arch=riscv64
 - pkg:deb/debian/libdicomscope-jni@3.6.0-28?arch=s390x
+- pkg:deb/debian/libdicomscope-jni@3.6.0-29?arch=riscv64
