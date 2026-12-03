@@ -3,3 +3,4 @@
 - pkg:deb/debian/gnome-software-doc@48.3-2?arch=all
 - pkg:deb/debian/gnome-software-doc@49.2-1?arch=all
 - pkg:deb/debian/gnome-software-doc@50~beta-1?arch=all
+- pkg:deb/debian/gnome-software-doc@51.1-1?arch=all
