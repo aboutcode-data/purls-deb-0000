@@ -32,3 +32,6 @@
 - pkg:deb/debian/vtk-dicom-tools@0.8.17-4%2Bb1?arch=armhf
 - pkg:deb/debian/vtk-dicom-tools@0.8.17-4%2Bb1?arch=i386
 - pkg:deb/debian/vtk-dicom-tools@0.8.17-4%2Bb1?arch=loong64
+- pkg:deb/debian/vtk-dicom-tools@0.8.17-4%2Bb1?arch=ppc64el
+- pkg:deb/debian/vtk-dicom-tools@0.8.17-4%2Bb1?arch=riscv64
+- pkg:deb/debian/vtk-dicom-tools@0.8.17-4%2Bb1?arch=s390x
