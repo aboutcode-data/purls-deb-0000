@@ -12,3 +12,4 @@
 - pkg:deb/debian/phyutility@2.7.3%2Bdfsg-4?arch=mipsel
 - pkg:deb/debian/phyutility@2.7.3%2Bdfsg-4?arch=ppc64el
 - pkg:deb/debian/phyutility@2.7.3%2Bdfsg-4?arch=s390x
+- pkg:deb/debian/phyutility@2.7.3%2Bdfsg-5?arch=riscv64
