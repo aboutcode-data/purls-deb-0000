@@ -22,3 +22,4 @@
 - pkg:deb/debian/gocc@0.0~git20230228.2292f9e-1%2Bb9?arch=i386
 - pkg:deb/debian/gocc@0.0~git20230228.2292f9e-1%2Bb9?arch=ppc64el
 - pkg:deb/debian/gocc@0.0~git20230228.2292f9e-1%2Bb9?arch=s390x
+- pkg:deb/debian/gocc@1.0.2-1%2Bb1?arch=riscv64
