@@ -1,3 +1,4 @@
 - pkg:deb/debian/openstack-debian-images-updater@1.73?arch=all
 - pkg:deb/debian/openstack-debian-images-updater@1.87?arch=all
 - pkg:deb/debian/openstack-debian-images-updater@1.95?arch=all
+- pkg:deb/debian/openstack-debian-images-updater@1.99?arch=all

@@ -10,3 +10,7 @@
 - pkg:deb/debian/openstack-debian-images-build-farm@1.95?arch=arm64
 - pkg:deb/debian/openstack-debian-images-build-farm@1.95?arch=i386
 - pkg:deb/debian/openstack-debian-images-build-farm@1.95?arch=ppc64el
+- pkg:deb/debian/openstack-debian-images-build-farm@1.99?arch=amd64
+- pkg:deb/debian/openstack-debian-images-build-farm@1.99?arch=arm64
+- pkg:deb/debian/openstack-debian-images-build-farm@1.99?arch=i386
+- pkg:deb/debian/openstack-debian-images-build-farm@1.99?arch=ppc64el
