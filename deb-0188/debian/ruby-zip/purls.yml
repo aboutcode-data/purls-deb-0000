@@ -2,3 +2,4 @@
 - pkg:deb/debian/ruby-zip@2.3.2-1?arch=all
 - pkg:deb/debian/ruby-zip@3.2.2-1?arch=all
 - pkg:deb/debian/ruby-zip@3.2.2-2?arch=all
+- pkg:deb/debian/ruby-zip@3.7.1%2Bdfsg-1?arch=all

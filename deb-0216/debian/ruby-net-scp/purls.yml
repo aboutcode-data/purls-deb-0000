@@ -2,3 +2,4 @@
 - pkg:deb/debian/ruby-net-scp@4.0.0-1?arch=all
 - pkg:deb/debian/ruby-net-scp@4.1.0-1?arch=all
 - pkg:deb/debian/ruby-net-scp@4.2.0-1?arch=all
+- pkg:deb/debian/ruby-net-scp@4.2.2-1?arch=all

@@ -22,3 +22,4 @@
 - pkg:deb/debian/librust-astral-async-zip-dev@0.0.22-2?arch=ppc64el
 - pkg:deb/debian/librust-astral-async-zip-dev@0.0.22-2?arch=riscv64
 - pkg:deb/debian/librust-astral-async-zip-dev@0.0.22-2?arch=s390x
+- pkg:deb/debian/librust-astral-async-zip-dev@0.0.22-3?arch=riscv64

@@ -38,6 +38,7 @@
 - pkg:deb/debian/ruby-bootsnap@1.26.1-1?arch=ppc64el
 - pkg:deb/debian/ruby-bootsnap@1.26.1-1?arch=riscv64
 - pkg:deb/debian/ruby-bootsnap@1.26.1-1?arch=s390x
+- pkg:deb/debian/ruby-bootsnap@1.26.2-1?arch=riscv64
 - pkg:deb/debian/ruby-bootsnap@1.4.6-1%2Bb2?arch=amd64
 - pkg:deb/debian/ruby-bootsnap@1.4.6-1%2Bb2?arch=arm64
 - pkg:deb/debian/ruby-bootsnap@1.4.6-1%2Bb2?arch=armhf
