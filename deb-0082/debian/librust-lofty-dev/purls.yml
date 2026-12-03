@@ -13,3 +13,4 @@
 - pkg:deb/debian/librust-lofty-dev@0.22.4-1?arch=ppc64el
 - pkg:deb/debian/librust-lofty-dev@0.22.4-1?arch=riscv64
 - pkg:deb/debian/librust-lofty-dev@0.22.4-1?arch=s390x
+- pkg:deb/debian/librust-lofty-dev@0.22.4-3?arch=riscv64
