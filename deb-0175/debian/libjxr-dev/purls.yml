@@ -19,3 +19,9 @@
 - pkg:deb/debian/libjxr-dev@1.2~git20170615.f752187-5?arch=mipsel
 - pkg:deb/debian/libjxr-dev@1.2~git20170615.f752187-5?arch=ppc64el
 - pkg:deb/debian/libjxr-dev@1.2~git20170615.f752187-5?arch=s390x
+- pkg:deb/debian/libjxr-dev@1.4.7-2?arch=amd64
+- pkg:deb/debian/libjxr-dev@1.4.7-2?arch=arm64
+- pkg:deb/debian/libjxr-dev@1.4.7-2?arch=armhf
+- pkg:deb/debian/libjxr-dev@1.4.7-2?arch=i386
+- pkg:deb/debian/libjxr-dev@1.4.7-2?arch=loong64
+- pkg:deb/debian/libjxr-dev@1.4.7-2?arch=ppc64el
