@@ -1,3 +1,4 @@
+- pkg:deb/debian/libghc-language-c-doc@0.10.2-1?arch=all
 - pkg:deb/debian/libghc-language-c-doc@0.8.3-1?arch=all
 - pkg:deb/debian/libghc-language-c-doc@0.9.1-1?arch=all
 - pkg:deb/debian/libghc-language-c-doc@0.9.4-1?arch=all
