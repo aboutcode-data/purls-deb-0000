@@ -6,3 +6,4 @@
 - pkg:deb/debian/libclanapp-1.0t64@1.0~svn3827-11.2%2Bb1?arch=ppc64el
 - pkg:deb/debian/libclanapp-1.0t64@1.0~svn3827-11.2%2Bb1?arch=riscv64
 - pkg:deb/debian/libclanapp-1.0t64@1.0~svn3827-11.2%2Bb1?arch=s390x
+- pkg:deb/debian/libclanapp-1.0t64@1.0~svn3827-14?arch=riscv64
