@@ -13,6 +13,7 @@
 - pkg:deb/debian/skeema@1.12.3%2Bds-2%2Bb3?arch=ppc64el
 - pkg:deb/debian/skeema@1.12.3%2Bds-2%2Bb3?arch=riscv64
 - pkg:deb/debian/skeema@1.12.3%2Bds-2%2Bb3?arch=s390x
+- pkg:deb/debian/skeema@1.12.3%2Bds-2%2Bb5?arch=riscv64
 - pkg:deb/debian/skeema@1.9.0%2Bds-1%2Bb6?arch=amd64
 - pkg:deb/debian/skeema@1.9.0%2Bds-1%2Bb6?arch=arm64
 - pkg:deb/debian/skeema@1.9.0%2Bds-1%2Bb6?arch=armel

@@ -1,5 +1,6 @@
 - pkg:deb/debian/terminews@1.2.2-1%2Bb15?arch=riscv64
 - pkg:deb/debian/terminews@1.2.2-1%2Bb16?arch=riscv64
+- pkg:deb/debian/terminews@1.2.2-1%2Bb18?arch=riscv64
 - pkg:deb/debian/terminews@1.2.2-1%2Bb23?arch=amd64
 - pkg:deb/debian/terminews@1.2.2-1%2Bb23?arch=arm64
 - pkg:deb/debian/terminews@1.2.2-1%2Bb23?arch=armel

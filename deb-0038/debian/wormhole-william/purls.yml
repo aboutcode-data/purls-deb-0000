@@ -22,3 +22,4 @@
 - pkg:deb/debian/wormhole-william@1.0.7-1%2Bb7?arch=ppc64el
 - pkg:deb/debian/wormhole-william@1.0.7-1%2Bb7?arch=riscv64
 - pkg:deb/debian/wormhole-william@1.0.7-1%2Bb7?arch=s390x
+- pkg:deb/debian/wormhole-william@1.0.7-1%2Bb9?arch=riscv64
