@@ -4,6 +4,7 @@
 - pkg:deb/debian/prometheus-mqtt-exporter@0.1.4-2%2Bb7?arch=i386
 - pkg:deb/debian/prometheus-mqtt-exporter@0.1.7-1%2Bb14?arch=riscv64
 - pkg:deb/debian/prometheus-mqtt-exporter@0.1.7-1%2Bb15?arch=riscv64
+- pkg:deb/debian/prometheus-mqtt-exporter@0.1.7-1%2Bb17?arch=riscv64
 - pkg:deb/debian/prometheus-mqtt-exporter@0.1.7-1%2Bb18?arch=amd64
 - pkg:deb/debian/prometheus-mqtt-exporter@0.1.7-1%2Bb18?arch=arm64
 - pkg:deb/debian/prometheus-mqtt-exporter@0.1.7-1%2Bb18?arch=armel

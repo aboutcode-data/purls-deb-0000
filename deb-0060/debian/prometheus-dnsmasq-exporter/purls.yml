@@ -13,3 +13,4 @@
 - pkg:deb/debian/prometheus-dnsmasq-exporter@0.3.0-2%2Bb5?arch=ppc64el
 - pkg:deb/debian/prometheus-dnsmasq-exporter@0.3.0-2%2Bb5?arch=riscv64
 - pkg:deb/debian/prometheus-dnsmasq-exporter@0.3.0-2%2Bb5?arch=s390x
+- pkg:deb/debian/prometheus-dnsmasq-exporter@0.3.0-2%2Bb7?arch=riscv64

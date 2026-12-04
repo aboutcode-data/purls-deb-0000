@@ -4,6 +4,7 @@
 - pkg:deb/debian/peco@0.5.1-1%2Bb17?arch=i386
 - pkg:deb/debian/peco@0.5.10-1%2Bb12?arch=riscv64
 - pkg:deb/debian/peco@0.5.10-1%2Bb13?arch=riscv64
+- pkg:deb/debian/peco@0.5.10-1%2Bb15?arch=riscv64
 - pkg:deb/debian/peco@0.5.10-1%2Bb17?arch=amd64
 - pkg:deb/debian/peco@0.5.10-1%2Bb17?arch=arm64
 - pkg:deb/debian/peco@0.5.10-1%2Bb17?arch=armel

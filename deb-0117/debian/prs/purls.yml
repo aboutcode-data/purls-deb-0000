@@ -13,3 +13,4 @@
 - pkg:deb/debian/prs@0.5.2%2Bdfsg-7?arch=ppc64el
 - pkg:deb/debian/prs@0.5.2%2Bdfsg-7?arch=riscv64
 - pkg:deb/debian/prs@0.5.2%2Bdfsg-7?arch=s390x
+- pkg:deb/debian/prs@0.5.2%2Bdfsg-9%2Bb1?arch=riscv64
