@@ -1,5 +1,6 @@
 - pkg:deb/debian/mkcert@1.4.4-1%2Bb13?arch=riscv64
 - pkg:deb/debian/mkcert@1.4.4-1%2Bb14?arch=riscv64
+- pkg:deb/debian/mkcert@1.4.4-1%2Bb16?arch=riscv64
 - pkg:deb/debian/mkcert@1.4.4-1%2Bb18?arch=amd64
 - pkg:deb/debian/mkcert@1.4.4-1%2Bb18?arch=arm64
 - pkg:deb/debian/mkcert@1.4.4-1%2Bb18?arch=armel

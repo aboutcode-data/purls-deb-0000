@@ -1,5 +1,6 @@
 - pkg:deb/debian/obs-cli@0.4.0-1%2Bb12?arch=riscv64
 - pkg:deb/debian/obs-cli@0.4.0-1%2Bb13?arch=riscv64
+- pkg:deb/debian/obs-cli@0.4.0-1%2Bb15?arch=riscv64
 - pkg:deb/debian/obs-cli@0.4.0-1%2Bb17?arch=amd64
 - pkg:deb/debian/obs-cli@0.4.0-1%2Bb17?arch=arm64
 - pkg:deb/debian/obs-cli@0.4.0-1%2Bb17?arch=armel
