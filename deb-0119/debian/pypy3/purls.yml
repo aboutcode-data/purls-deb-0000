@@ -26,3 +26,6 @@
 - pkg:deb/debian/pypy3@7.3.5%2Bdfsg-2%2Bdeb11u2?arch=arm64
 - pkg:deb/debian/pypy3@7.3.5%2Bdfsg-2%2Bdeb11u2?arch=armhf
 - pkg:deb/debian/pypy3@7.3.5%2Bdfsg-2%2Bdeb11u2?arch=i386
+- pkg:deb/debian/pypy3@8.1.1%2Bdfsg-1?arch=arm64
+- pkg:deb/debian/pypy3@8.1.1%2Bdfsg-1?arch=armhf
+- pkg:deb/debian/pypy3@8.1.1%2Bdfsg-1?arch=ppc64el

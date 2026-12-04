@@ -1,5 +1,6 @@
 - pkg:deb/debian/qrterminal@3.0.0-2%2Bb11?arch=riscv64
 - pkg:deb/debian/qrterminal@3.0.0-2%2Bb12?arch=riscv64
+- pkg:deb/debian/qrterminal@3.0.0-2%2Bb14?arch=riscv64
 - pkg:deb/debian/qrterminal@3.0.0-2%2Bb15?arch=amd64
 - pkg:deb/debian/qrterminal@3.0.0-2%2Bb15?arch=arm64
 - pkg:deb/debian/qrterminal@3.0.0-2%2Bb15?arch=armel
