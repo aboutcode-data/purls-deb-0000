@@ -1,1 +1,2 @@
 - pkg:deb/debian/python3-jupyterlab-macaulay2@0.3.0-1?arch=all
+- pkg:deb/debian/python3-jupyterlab-macaulay2@0.4.0-1?arch=all
