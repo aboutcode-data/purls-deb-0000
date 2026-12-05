@@ -1,3 +1,4 @@
 - pkg:deb/debian/qt6-multimedia-doc-html@6.10.2-2?arch=all
+- pkg:deb/debian/qt6-multimedia-doc-html@6.11.2-4?arch=all
 - pkg:deb/debian/qt6-multimedia-doc-html@6.8.2-8?arch=all
 - pkg:deb/debian/qt6-multimedia-doc-html@6.9.2-5?arch=all
