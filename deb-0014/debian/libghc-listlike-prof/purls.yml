@@ -19,4 +19,7 @@
 - pkg:deb/debian/libghc-listlike-prof@4.7.8.2-2?arch=ppc64el
 - pkg:deb/debian/libghc-listlike-prof@4.7.8.2-2?arch=riscv64
 - pkg:deb/debian/libghc-listlike-prof@4.7.8.2-2?arch=s390x
+- pkg:deb/debian/libghc-listlike-prof@4.7.8.4-1%2Bb3?arch=amd64
+- pkg:deb/debian/libghc-listlike-prof@4.7.8.4-1%2Bb3?arch=armhf
+- pkg:deb/debian/libghc-listlike-prof@4.7.8.4-1%2Bb3?arch=i386
 - pkg:deb/debian/libghc-listlike-prof@4.7.8.4-1?arch=loong64
