@@ -1,3 +1,4 @@
+- pkg:deb/debian/libghc-hspec-doc@2.11.18-2?arch=all
 - pkg:deb/debian/libghc-hspec-doc@2.11.9-2?arch=all
 - pkg:deb/debian/libghc-hspec-doc@2.7.1-2?arch=all
 - pkg:deb/debian/libghc-hspec-doc@2.8.5-2?arch=all
