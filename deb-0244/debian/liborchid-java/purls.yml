@@ -1,1 +1,2 @@
 - pkg:deb/debian/liborchid-java@2.11.0%2Bds-1?arch=all
+- pkg:deb/debian/liborchid-java@3.2.0%2Bds-1?arch=all
