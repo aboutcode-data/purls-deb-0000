@@ -15,3 +15,4 @@
 - pkg:deb/debian/rime-data-bopomofo@0.0~git20250729.1859af6-1?arch=ppc64el
 - pkg:deb/debian/rime-data-bopomofo@0.0~git20250729.1859af6-1?arch=riscv64
 - pkg:deb/debian/rime-data-bopomofo@0.0~git20250729.1859af6-1?arch=s390x
+- pkg:deb/debian/rime-data-bopomofo@0.0~git20260509.6085c9a-3?arch=riscv64
