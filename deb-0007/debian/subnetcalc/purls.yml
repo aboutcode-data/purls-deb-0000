@@ -26,3 +26,4 @@
 - pkg:deb/debian/subnetcalc@2.6.5-1?arch=ppc64el
 - pkg:deb/debian/subnetcalc@2.6.5-1?arch=riscv64
 - pkg:deb/debian/subnetcalc@2.6.5-1?arch=s390x
+- pkg:deb/debian/subnetcalc@3.0.1-1?arch=riscv64
