@@ -2,3 +2,4 @@
 - pkg:deb/debian/libghc-http-types-doc@0.12.3-5?arch=all
 - pkg:deb/debian/libghc-http-types-doc@0.12.4-1?arch=all
 - pkg:deb/debian/libghc-http-types-doc@0.12.4-3?arch=all
+- pkg:deb/debian/libghc-http-types-doc@0.12.6-1?arch=all
