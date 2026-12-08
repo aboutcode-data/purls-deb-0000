@@ -35,3 +35,4 @@
 - pkg:deb/debian/libimager-perl@1.040%2Bdfsg-1?arch=ppc64el
 - pkg:deb/debian/libimager-perl@1.040%2Bdfsg-1?arch=riscv64
 - pkg:deb/debian/libimager-perl@1.040%2Bdfsg-1?arch=s390x
+- pkg:deb/debian/libimager-perl@1.041%2Bdfsg-1?arch=riscv64
