@@ -6,3 +6,4 @@
 - pkg:deb/debian/quill-dev@13.1.0-1?arch=ppc64el
 - pkg:deb/debian/quill-dev@13.1.0-1?arch=riscv64
 - pkg:deb/debian/quill-dev@13.1.0-1?arch=s390x
+- pkg:deb/debian/quill-dev@14.0.0-1?arch=riscv64
