@@ -3,3 +3,4 @@
 - pkg:deb/debian/libdebuginfod-common@0.192-4~bpo12%2B1?arch=all
 - pkg:deb/debian/libdebuginfod-common@0.193-3~bpo13%2B1?arch=all
 - pkg:deb/debian/libdebuginfod-common@0.194-1?arch=all
+- pkg:deb/debian/libdebuginfod-common@0.197-2?arch=all
