@@ -22,4 +22,5 @@
 - pkg:deb/debian/haskell-misfortune@0.1.2.1-6%2Bb3?arch=arm64
 - pkg:deb/debian/haskell-misfortune@0.1.2.1-6%2Bb3?arch=armhf
 - pkg:deb/debian/haskell-misfortune@0.1.2.1-6%2Bb3?arch=i386
+- pkg:deb/debian/haskell-misfortune@0.1.2.1-6%2Bb4?arch=ppc64el
 - pkg:deb/debian/haskell-misfortune@0.1.2.1-6?arch=loong64
