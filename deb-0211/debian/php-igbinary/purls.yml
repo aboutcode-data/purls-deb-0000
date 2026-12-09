@@ -11,4 +11,5 @@
 - pkg:deb/debian/php-igbinary@3.2.13-1?arch=mipsel
 - pkg:deb/debian/php-igbinary@3.2.13-1?arch=ppc64el
 - pkg:deb/debian/php-igbinary@3.2.13-1?arch=s390x
+- pkg:deb/debian/php-igbinary@3.2.16-11?arch=all
 - pkg:deb/debian/php-igbinary@3.2.16-4?arch=all
