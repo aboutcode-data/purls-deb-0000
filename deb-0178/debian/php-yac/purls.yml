@@ -12,3 +12,5 @@
 - pkg:deb/debian/php-yac@2.3.1%2B0.9.2-5?arch=mipsel
 - pkg:deb/debian/php-yac@2.3.1%2B0.9.2-5?arch=ppc64el
 - pkg:deb/debian/php-yac@2.3.1%2B0.9.2-5?arch=s390x
+- pkg:deb/debian/php-yac@3.0.2-6?arch=all
+- pkg:deb/debian/php-yac@3.0.3-1?arch=all
