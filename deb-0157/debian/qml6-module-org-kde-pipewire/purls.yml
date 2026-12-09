@@ -13,3 +13,5 @@
 - pkg:deb/debian/qml6-module-org-kde-pipewire@6.5.3-1?arch=ppc64el
 - pkg:deb/debian/qml6-module-org-kde-pipewire@6.5.3-1?arch=riscv64
 - pkg:deb/debian/qml6-module-org-kde-pipewire@6.5.3-1?arch=s390x
+- pkg:deb/debian/qml6-module-org-kde-pipewire@6.8.3-2?arch=amd64
+- pkg:deb/debian/qml6-module-org-kde-pipewire@6.8.3-2?arch=s390x
