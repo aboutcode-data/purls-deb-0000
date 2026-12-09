@@ -13,3 +13,4 @@
 - pkg:deb/debian/gecode-flatzinc@6.2.0%2Bgit20260120-1?arch=loong64
 - pkg:deb/debian/gecode-flatzinc@6.2.0%2Bgit20260120-1?arch=ppc64el
 - pkg:deb/debian/gecode-flatzinc@6.2.0%2Bgit20260120-1?arch=s390x
+- pkg:deb/debian/gecode-flatzinc@6.6.0-2?arch=riscv64
