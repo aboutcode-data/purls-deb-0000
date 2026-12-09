@@ -21,4 +21,5 @@
 - pkg:deb/debian/libghc-yi-core-dev@0.19.4-1?arch=s390x
 - pkg:deb/debian/libghc-yi-core-dev@0.19.4-2%2Bb3?arch=amd64
 - pkg:deb/debian/libghc-yi-core-dev@0.19.4-2%2Bb3?arch=i386
+- pkg:deb/debian/libghc-yi-core-dev@0.19.4-2%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-yi-core-dev@0.19.4-2?arch=loong64
