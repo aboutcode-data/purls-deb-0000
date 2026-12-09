@@ -10,3 +10,6 @@
 - pkg:deb/debian/libgmerlin-avdec3@2.0.0%2Bds-5?arch=arm64
 - pkg:deb/debian/libgmerlin-avdec3@2.0.0%2Bds-5?arch=armhf
 - pkg:deb/debian/libgmerlin-avdec3@2.0.0%2Bds-5?arch=i386
+- pkg:deb/debian/libgmerlin-avdec3@2.0.0%2Bds-5?arch=loong64
+- pkg:deb/debian/libgmerlin-avdec3@2.0.0%2Bds-5?arch=ppc64el
+- pkg:deb/debian/libgmerlin-avdec3@2.0.0%2Bds-5?arch=s390x
