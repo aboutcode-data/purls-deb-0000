@@ -27,3 +27,5 @@
 - pkg:deb/debian/plasma-nm@6.5.3-2?arch=riscv64
 - pkg:deb/debian/plasma-nm@6.5.3-2?arch=s390x
 - pkg:deb/debian/plasma-nm@6.5.4-1?arch=loong64
+- pkg:deb/debian/plasma-nm@6.8.3-1?arch=arm64
+- pkg:deb/debian/plasma-nm@6.8.3-1?arch=armhf
