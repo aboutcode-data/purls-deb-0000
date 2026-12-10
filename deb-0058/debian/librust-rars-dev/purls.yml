@@ -5,3 +5,4 @@
 - pkg:deb/debian/librust-rars-dev@0.13.2%2Bds-2?arch=loong64
 - pkg:deb/debian/librust-rars-dev@0.13.2%2Bds-2?arch=ppc64el
 - pkg:deb/debian/librust-rars-dev@0.13.2%2Bds-2?arch=s390x
+- pkg:deb/debian/librust-rars-dev@0.13.2%2Bds-3?arch=riscv64
