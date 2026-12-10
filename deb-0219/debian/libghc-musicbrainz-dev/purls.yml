@@ -19,6 +19,11 @@
 - pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-5%2Bb2?arch=armel
 - pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-5%2Bb2?arch=armhf
 - pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-5%2Bb3?arch=i386
+- pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-6%2Bb4?arch=arm64
+- pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-6%2Bb4?arch=armhf
+- pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-6%2Bb4?arch=i386
+- pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-6%2Bb4?arch=s390x
+- pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-6%2Bb5?arch=amd64
 - pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-6?arch=amd64
 - pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-6?arch=arm64
 - pkg:deb/debian/libghc-musicbrainz-dev@0.4.1-6?arch=armhf
