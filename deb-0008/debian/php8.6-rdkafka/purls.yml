@@ -2,5 +2,6 @@
 - pkg:deb/debian/php8.6-rdkafka@6.0.5-7?arch=arm64
 - pkg:deb/debian/php8.6-rdkafka@6.0.5-7?arch=armhf
 - pkg:deb/debian/php8.6-rdkafka@6.0.5-7?arch=i386
+- pkg:deb/debian/php8.6-rdkafka@6.0.5-7?arch=loong64
 - pkg:deb/debian/php8.6-rdkafka@6.0.5-7?arch=ppc64el
 - pkg:deb/debian/php8.6-rdkafka@6.0.5-7?arch=s390x

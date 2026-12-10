@@ -3,4 +3,5 @@
 - pkg:deb/debian/php8.6-memcached@3.4.0-5?arch=armhf
 - pkg:deb/debian/php8.6-memcached@3.4.0-5?arch=i386
 - pkg:deb/debian/php8.6-memcached@3.4.0-5?arch=ppc64el
+- pkg:deb/debian/php8.6-memcached@3.4.0-5?arch=riscv64
 - pkg:deb/debian/php8.6-memcached@3.4.0-5?arch=s390x
