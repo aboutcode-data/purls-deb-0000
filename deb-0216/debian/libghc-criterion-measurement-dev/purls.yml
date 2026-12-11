@@ -29,3 +29,5 @@
 - pkg:deb/debian/libghc-criterion-measurement-dev@0.2.3.0-1?arch=ppc64el
 - pkg:deb/debian/libghc-criterion-measurement-dev@0.2.3.0-1?arch=riscv64
 - pkg:deb/debian/libghc-criterion-measurement-dev@0.2.3.0-1?arch=s390x
+- pkg:deb/debian/libghc-criterion-measurement-dev@0.2.5.0-1?arch=arm64
+- pkg:deb/debian/libghc-criterion-measurement-dev@0.2.5.0-1?arch=armhf
