@@ -1,1 +1,2 @@
 - pkg:deb/debian/ruby-down@5.6.1-4?arch=all
+- pkg:deb/debian/ruby-down@6.1.0-3?arch=all

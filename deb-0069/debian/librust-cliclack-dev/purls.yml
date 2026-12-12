@@ -1,2 +1,3 @@
 - pkg:deb/debian/librust-cliclack-dev@0.5.8-1?arch=arm64
 - pkg:deb/debian/librust-cliclack-dev@0.5.8-1?arch=armhf
+- pkg:deb/debian/librust-cliclack-dev@0.5.8-1?arch=loong64

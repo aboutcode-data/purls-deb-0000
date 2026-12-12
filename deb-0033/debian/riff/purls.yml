@@ -14,3 +14,4 @@
 - pkg:deb/debian/riff@3.6.2-1?arch=ppc64el
 - pkg:deb/debian/riff@3.6.2-1?arch=riscv64
 - pkg:deb/debian/riff@3.6.2-1?arch=s390x
+- pkg:deb/debian/riff@3.7.0-1?arch=riscv64
