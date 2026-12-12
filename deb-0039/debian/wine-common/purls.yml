@@ -1,3 +1,4 @@
 - pkg:deb/debian/wine-common@10.0~repack-11?arch=all
 - pkg:deb/debian/wine-common@10.0~repack-12?arch=all
 - pkg:deb/debian/wine-common@11.0~repack-3?arch=all
+- pkg:deb/debian/wine-common@12.0~rc2~repack-1?arch=all
