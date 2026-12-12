@@ -23,4 +23,5 @@
 - pkg:deb/debian/libghc-hmatrix-prof@0.20.2-5%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-hmatrix-prof@0.20.2-5%2Bb3?arch=i386
 - pkg:deb/debian/libghc-hmatrix-prof@0.20.2-5%2Bb3?arch=s390x
+- pkg:deb/debian/libghc-hmatrix-prof@0.20.2-5%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-hmatrix-prof@0.20.2-5?arch=loong64
