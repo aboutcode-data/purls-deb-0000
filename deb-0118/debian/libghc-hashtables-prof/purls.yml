@@ -30,4 +30,5 @@
 - pkg:deb/debian/libghc-hashtables-prof@1.4.2-2%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-hashtables-prof@1.4.2-2%2Bb3?arch=i386
 - pkg:deb/debian/libghc-hashtables-prof@1.4.2-2%2Bb3?arch=s390x
+- pkg:deb/debian/libghc-hashtables-prof@1.4.2-2%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-hashtables-prof@1.4.2-2?arch=loong64
