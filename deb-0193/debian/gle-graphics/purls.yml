@@ -43,4 +43,5 @@
 - pkg:deb/debian/gle-graphics@4.3.9-3?arch=amd64
 - pkg:deb/debian/gle-graphics@4.3.9-3?arch=i386
 - pkg:deb/debian/gle-graphics@4.3.9-3?arch=loong64
+- pkg:deb/debian/gle-graphics@4.3.9-3?arch=riscv64
 - pkg:deb/debian/gle-graphics@4.3.9-3?arch=s390x

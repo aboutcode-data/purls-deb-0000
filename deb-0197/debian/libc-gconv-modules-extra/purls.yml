@@ -24,4 +24,5 @@
 - pkg:deb/debian/libc-gconv-modules-extra@2.43-7?arch=riscv64
 - pkg:deb/debian/libc-gconv-modules-extra@2.44-4?arch=amd64
 - pkg:deb/debian/libc-gconv-modules-extra@2.44-4?arch=i386
+- pkg:deb/debian/libc-gconv-modules-extra@2.44-4?arch=loong64
 - pkg:deb/debian/libc-gconv-modules-extra@2.44-4?arch=ppc64el

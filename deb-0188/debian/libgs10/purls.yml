@@ -32,3 +32,5 @@
 - pkg:deb/debian/libgs10@10.06.0~dfsg-3?arch=ppc64el
 - pkg:deb/debian/libgs10@10.06.0~dfsg-3?arch=riscv64
 - pkg:deb/debian/libgs10@10.06.0~dfsg-3?arch=s390x
+- pkg:deb/debian/libgs10@10.08.1~dfsg-1?arch=loong64
+- pkg:deb/debian/libgs10@10.08.1~dfsg-1?arch=riscv64
