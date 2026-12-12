@@ -25,3 +25,4 @@
 - pkg:deb/debian/kamoso@25.08.2-1?arch=ppc64el
 - pkg:deb/debian/kamoso@25.08.2-1?arch=riscv64
 - pkg:deb/debian/kamoso@25.08.2-1?arch=s390x
+- pkg:deb/debian/kamoso@26.12.0-1?arch=riscv64
