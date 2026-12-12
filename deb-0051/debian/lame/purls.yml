@@ -19,3 +19,4 @@
 - pkg:deb/debian/lame@3.100-6?arch=mipsel
 - pkg:deb/debian/lame@3.100-6?arch=ppc64el
 - pkg:deb/debian/lame@3.100-6?arch=s390x
+- pkg:deb/debian/lame@4.1%2Bdfsg-1?arch=loong64
