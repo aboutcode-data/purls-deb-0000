@@ -6,3 +6,4 @@
 - pkg:deb/debian/librust-octocrab-dev@0.43.0-1?arch=ppc64el
 - pkg:deb/debian/librust-octocrab-dev@0.43.0-1?arch=riscv64
 - pkg:deb/debian/librust-octocrab-dev@0.43.0-1?arch=s390x
+- pkg:deb/debian/librust-octocrab-dev@0.43.0-3?arch=riscv64
