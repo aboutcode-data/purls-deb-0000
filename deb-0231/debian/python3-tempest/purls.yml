@@ -3,5 +3,6 @@
 - pkg:deb/debian/python3-tempest@43.0.0-3?arch=all
 - pkg:deb/debian/python3-tempest@45.0.0-2?arch=all
 - pkg:deb/debian/python3-tempest@45.0.0-3?arch=all
+- pkg:deb/debian/python3-tempest@47.0.0-10?arch=all
 - pkg:deb/debian/python3-tempest@47.0.0-5?arch=all
 - pkg:deb/debian/python3-tempest@47.0.0-6?arch=all
