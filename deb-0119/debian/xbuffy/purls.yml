@@ -22,3 +22,4 @@
 - pkg:deb/debian/xbuffy@3.3.bl.3.dfsg-12?arch=ppc64el
 - pkg:deb/debian/xbuffy@3.3.bl.3.dfsg-12?arch=riscv64
 - pkg:deb/debian/xbuffy@3.3.bl.3.dfsg-12?arch=s390x
+- pkg:deb/debian/xbuffy@3.3.bl.3.dfsg-13?arch=riscv64
