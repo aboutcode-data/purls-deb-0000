@@ -3,4 +3,5 @@
 - pkg:deb/debian/dh-ada-library@7.3?arch=armhf
 - pkg:deb/debian/dh-ada-library@7.3?arch=i386
 - pkg:deb/debian/dh-ada-library@8.6?arch=all
+- pkg:deb/debian/dh-ada-library@9.12?arch=all
 - pkg:deb/debian/dh-ada-library@9.9?arch=all
