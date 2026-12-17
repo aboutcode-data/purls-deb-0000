@@ -29,3 +29,4 @@
 - pkg:deb/debian/libgphobos-dev@16.2.0-2?arch=armhf
 - pkg:deb/debian/libgphobos-dev@16.2.0-2?arch=loong64
 - pkg:deb/debian/libgphobos-dev@16.2.0-2?arch=ppc64el
+- pkg:deb/debian/libgphobos-dev@16.2.0-2?arch=riscv64
