@@ -35,3 +35,5 @@
 - pkg:deb/debian/ngmlr@0.2.7%2Bgit20210816.a2a31fb%2Bdfsg-5?arch=i386
 - pkg:deb/debian/ngmlr@0.2.7%2Bgit20210816.a2a31fb%2Bdfsg-5?arch=loong64
 - pkg:deb/debian/ngmlr@0.2.7%2Bgit20210816.a2a31fb%2Bdfsg-5?arch=ppc64el
+- pkg:deb/debian/ngmlr@0.2.7%2Bgit20210816.a2a31fb%2Bdfsg-6?arch=riscv64
+- pkg:deb/debian/ngmlr@0.2.7%2Bgit20210816.a2a31fb%2Bdfsg-6?arch=s390x
