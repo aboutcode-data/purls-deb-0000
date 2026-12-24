@@ -1,1 +1,3 @@
 - pkg:deb/debian/libstd-rust-1.100@1.100.1%2Bdfsg1-1~exp3?arch=s390x
+- pkg:deb/debian/libstd-rust-1.100@1.100.1%2Bdfsg1-1~exp4?arch=amd64
+- pkg:deb/debian/libstd-rust-1.100@1.100.1%2Bdfsg1-1~exp4?arch=ppc64el
