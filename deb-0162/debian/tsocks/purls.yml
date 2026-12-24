@@ -26,3 +26,7 @@
 - pkg:deb/debian/tsocks@1.8beta5%2Bds1-4?arch=ppc64el
 - pkg:deb/debian/tsocks@1.8beta5%2Bds1-4?arch=riscv64
 - pkg:deb/debian/tsocks@1.8beta5%2Bds1-4?arch=s390x
+- pkg:deb/debian/tsocks@1.8beta5%2Bds1-5%2Bb3?arch=amd64
+- pkg:deb/debian/tsocks@1.8beta5%2Bds1-5%2Bb3?arch=i386
+- pkg:deb/debian/tsocks@1.8beta5%2Bds1-5%2Bb3?arch=ppc64el
+- pkg:deb/debian/tsocks@1.8beta5%2Bds1-5%2Bb3?arch=s390x

@@ -34,3 +34,8 @@
 - pkg:deb/debian/supertuxkart@1.5-2~bpo13%2B1?arch=ppc64el
 - pkg:deb/debian/supertuxkart@1.5-2~bpo13%2B1?arch=riscv64
 - pkg:deb/debian/supertuxkart@1.5-2~bpo13%2B1?arch=s390x
+- pkg:deb/debian/supertuxkart@1.5-3%2Bb1?arch=amd64
+- pkg:deb/debian/supertuxkart@1.5-3%2Bb1?arch=i386
+- pkg:deb/debian/supertuxkart@1.5-3%2Bb1?arch=loong64
+- pkg:deb/debian/supertuxkart@1.5-3%2Bb1?arch=ppc64el
+- pkg:deb/debian/supertuxkart@1.5-3%2Bb1?arch=s390x
