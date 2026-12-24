@@ -20,3 +20,7 @@
 - pkg:deb/debian/libcoq-iris@4.4.0-2?arch=i386
 - pkg:deb/debian/libcoq-iris@4.4.0-2?arch=ppc64el
 - pkg:deb/debian/libcoq-iris@4.4.0-2?arch=s390x
+- pkg:deb/debian/libcoq-iris@4.5.0-3?arch=amd64
+- pkg:deb/debian/libcoq-iris@4.5.0-3?arch=arm64
+- pkg:deb/debian/libcoq-iris@4.5.0-3?arch=ppc64el
+- pkg:deb/debian/libcoq-iris@4.5.0-3?arch=s390x
