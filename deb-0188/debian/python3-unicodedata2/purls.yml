@@ -37,3 +37,4 @@
 - pkg:deb/debian/python3-unicodedata2@18.0.0%2Bds-1%2Bb2?arch=loong64
 - pkg:deb/debian/python3-unicodedata2@18.0.0%2Bds-1%2Bb2?arch=ppc64el
 - pkg:deb/debian/python3-unicodedata2@18.0.0%2Bds-1%2Bb2?arch=s390x
+- pkg:deb/debian/python3-unicodedata2@18.0.0%2Bds.2-1?arch=riscv64
