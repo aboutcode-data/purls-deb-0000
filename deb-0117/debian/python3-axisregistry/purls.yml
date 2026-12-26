@@ -1,2 +1,3 @@
 - pkg:deb/debian/python3-axisregistry@0.3.5-2?arch=all
 - pkg:deb/debian/python3-axisregistry@0.3.5-3?arch=all
+- pkg:deb/debian/python3-axisregistry@0.6.0-3?arch=all
