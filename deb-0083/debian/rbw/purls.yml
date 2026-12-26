@@ -5,3 +5,4 @@
 - pkg:deb/debian/rbw@1.13.2-3%2Bb1?arch=ppc64el
 - pkg:deb/debian/rbw@1.13.2-3%2Bb1?arch=s390x
 - pkg:deb/debian/rbw@1.13.2-3?arch=riscv64
+- pkg:deb/debian/rbw@1.15.0-5?arch=riscv64
