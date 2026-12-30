@@ -26,3 +26,4 @@
 - pkg:deb/debian/ircii@20240918-1?arch=ppc64el
 - pkg:deb/debian/ircii@20240918-1?arch=riscv64
 - pkg:deb/debian/ircii@20240918-1?arch=s390x
+- pkg:deb/debian/ircii@20260115-1%2Bb1?arch=riscv64
