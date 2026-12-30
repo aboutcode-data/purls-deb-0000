@@ -11,6 +11,7 @@
 - pkg:deb/debian/tf5@5.0beta8-10?arch=arm64
 - pkg:deb/debian/tf5@5.0beta8-10?arch=armhf
 - pkg:deb/debian/tf5@5.0beta8-10?arch=i386
+- pkg:deb/debian/tf5@5.0beta8-14%2Bb1?arch=riscv64
 - pkg:deb/debian/tf5@5.0beta8-14?arch=amd64
 - pkg:deb/debian/tf5@5.0beta8-14?arch=arm64
 - pkg:deb/debian/tf5@5.0beta8-14?arch=armel
