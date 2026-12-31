@@ -8,6 +8,7 @@
 - pkg:deb/debian/mariadb-plugin-hashicorp-key-management@10.11.14-0%2Bdeb12u2?arch=ppc64el
 - pkg:deb/debian/mariadb-plugin-hashicorp-key-management@10.11.14-0%2Bdeb12u2?arch=s390x
 - pkg:deb/debian/mariadb-plugin-hashicorp-key-management@11.8.10%2Bds-2%2Bb1?arch=loong64
+- pkg:deb/debian/mariadb-plugin-hashicorp-key-management@11.8.10%2Bds-2%2Bb1?arch=s390x
 - pkg:deb/debian/mariadb-plugin-hashicorp-key-management@11.8.3-0%2Bdeb13u1?arch=amd64
 - pkg:deb/debian/mariadb-plugin-hashicorp-key-management@11.8.3-0%2Bdeb13u1?arch=arm64
 - pkg:deb/debian/mariadb-plugin-hashicorp-key-management@11.8.3-0%2Bdeb13u1?arch=armel
