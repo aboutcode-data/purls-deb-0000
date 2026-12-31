@@ -26,3 +26,4 @@
 - pkg:deb/debian/grub-customizer@5.2.5-1?arch=ppc64el
 - pkg:deb/debian/grub-customizer@5.2.5-1?arch=riscv64
 - pkg:deb/debian/grub-customizer@5.2.5-1?arch=s390x
+- pkg:deb/debian/grub-customizer@6.0.0-1?arch=riscv64
