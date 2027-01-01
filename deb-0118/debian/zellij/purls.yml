@@ -1,0 +1,2 @@
+- pkg:deb/debian/zellij@0.46.2%2Bds-5?arch=loong64
+- pkg:deb/debian/zellij@0.46.2%2Bds-5?arch=s390x
