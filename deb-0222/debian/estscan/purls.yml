@@ -13,3 +13,4 @@
 - pkg:deb/debian/estscan@3.0.3-6?arch=mipsel
 - pkg:deb/debian/estscan@3.0.3-6?arch=ppc64el
 - pkg:deb/debian/estscan@3.0.3-6?arch=s390x
+- pkg:deb/debian/estscan@3.0.3-7?arch=riscv64
