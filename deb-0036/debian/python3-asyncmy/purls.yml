@@ -6,3 +6,4 @@
 - pkg:deb/debian/python3-asyncmy@0.2.10-1%2Bb1?arch=ppc64el
 - pkg:deb/debian/python3-asyncmy@0.2.10-1%2Bb1?arch=riscv64
 - pkg:deb/debian/python3-asyncmy@0.2.10-1%2Bb1?arch=s390x
+- pkg:deb/debian/python3-asyncmy@0.3.0-1?arch=riscv64
